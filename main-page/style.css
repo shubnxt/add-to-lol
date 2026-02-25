@@ -1,0 +1,57 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    background: linear-gradient(to right, #ffffff, hsl(0, 0%, 100%));
+}
+
+/* Main */
+h1{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 40px;
+}
+
+/* Form Box */
+form{
+    display: flex;
+    flex-direction: column;
+    background: rgb(101, 95, 95);
+    padding: 40px;
+    width: 250px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+/* Inputs */
+input{
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+/* login */
+button{
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: rgb(116, 126, 136);
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background: #484848;
+}
+label{
+    color: rgb(255, 255, 255);
+}
